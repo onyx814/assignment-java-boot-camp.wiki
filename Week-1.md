@@ -3,6 +3,17 @@
 ![e-commerce system flow](https://github.com/onyx814/assignment-java-boot-camp/blob/week1/e-commerce%20system%20flow.jpg)# 
 
 ## อธิบาย flow การทำงาน
+ 1. เมื่อเข้าระบบมา (Load) จะเห็นสินค้าที่มีอยู่ในระบบทั้งหมด 5 รายการ ได้แก่ ตุ๊กตาน้องหมาบลูด๊อก, เสื้อตุ๊กตาน้องหมาบลูด๊อก, หมอนพิงหลัง แก้ออฟฟิตซินโดรม, หมอนข้างนุ่มนิ่ม และ ผ้าปูที่นอนเก็บความเย็น 5 ฟุต
+2. เมื่อทำการค้นหา (search) สินค้า จากชื่อ เช่น คำว่า "ตุ๊กตา" จะเห็นสินค้าสองรายการ ได้แก่ ตุ๊กตาน้องหมาบลูด๊อกและเสื้อตุ๊กตาน้องหมาบลูด๊อก
+3. กดเลือก (choose) ตุ๊กตาน้องหมาบลูด๊อก จะเห็นหน้าที่แสดงรายละเอียดของสินค้าตุ๊กตา ได้แก่ ชื่อ รายละเอียด และราคา
+4. กดปุ่ม "ใส่ตะกร้า" (pick) เพื่อหยิบ ตุ๊กตาน้องหมาบลูด๊อก ที่ต้องการ ใส่ตะกร้าสินค้า
+5. เมื่อได้สินค้าที่ต้องการในตะกร้า (basket) แล้ว จะเห็นรายละเอียดของสินค้า ที่เราเลือกไว้ในตะกร้า รวมทั้งราคาของตุ๊กตาน้องหมาบลูด๊อก 
+6. เมื่อตกลงที่จะซื้อ ตุ๊กตาน้องหมาบลูด๊อก นี้แล้ว กดปุ่ม "ชำระค่าสินค้า" (checkout)
+7. ใช้ที่อยู่หลักเป็นที่อยู่ในการจัดส่งสินค้า แล้วกดปุ่ม "ดำเนินการต่อ" (shipping)
+8. หลังจากกดปุ่ม "ดำเนินการต่อ" แล้ว ก็จะมาเลือกวิธีการชำระเงิน (payment) ในที่นี้ มีอยู่ 3 อย่าง คือ เคาน์เตอร์เซอร์วิส, เก็บเงินปลายทาง, บัตรเครดิตหรือบัตรเดบิต 
+9. หลังจากเลือกวิธีชำระเงิน คือ เก็บเงินปลายทาง จึง กดปุ่ม "สั่งซื้อสินค้า" ในขั้นตอนสุดท้าย (payment transaction)
+10. หลังจากกดปุ่มจะได้ "ใบแจ้งการชำระเงิน"(order) แสดงว่า คำสั่งซื้อนี้ได้ถูกสร้างขึ้นแล้วแต่ยังไม่สำเร็จ เพราะยังไม่ได้ชำระเงิน จากการจ่ายเงินปลายทางเมื่อสินค้าไปถึงยังที่อยู่ที่ได้ระบุไว้ 
+11. การทำงานของ flow ได้จบถึงตรงนี้
 
 ## Table Design
 ![ER-Diagram](https://github.com/onyx814/assignment-java-boot-camp/blob/week1/Table%20of%20e-commerce%20system.jpg)
@@ -26,6 +37,3 @@
 | GET   | /week1/payments | หาวิธีการชำระเงินทั้งหมดที่ระบบมี | - | [response_find_payment_all](https://github.com/onyx814/assignment-java-boot-camp/blob/week1/resp/response_payment_find_all.json)
 | POST   | /week1/orders/confirm| ทำการสร้างรายการ order (สั่งซื้อสินค้า) | [request_confirm_order](https://github.com/onyx814/assignment-java-boot-camp/blob/week1/req/request_confirm_order.json) | [response_confirm_order](https://github.com/onyx814/assignment-java-boot-camp/blob/week1/resp/response_confirm_order.json)
 | GET   | /week1/orders/{id} | get ข้อมูลรายการคำสั่งซื้อสินค้าจาก order id (summary) | - | [response_find_order_by_id](https://github.com/onyx814/assignment-java-boot-camp/blob/week1/resp/response_order_find_by_id.json)
-
-
-### อธิบายลำดับการเรียกใช้ APIs 
