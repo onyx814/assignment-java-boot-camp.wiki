@@ -12,7 +12,20 @@
 
 ***
 # APIs Design
+หมายเหตุ : port สำหรับใช้ทดสอบ คือ 9090
 | Method | Url | Description | Sample Valid Request Body | Sample Valid Response Body | 
 | ------ | --- | ---------- | --------------------------- | --------------------------- |
-| Get   | /api/auth/signup | Sign up | [JSON](#signup) | [JSON](#signup)
-| POST   | /api/auth/signin | Log in | [JSON](#signin) | [JSON](#signin)
+| GET| /week1/products | หาข้อมูลสินค้าทั้งหมด | [JSON](#signup) | [JSON](#signup)
+| GET   | /week1/products/catalog/{name} | หาข้อมูลของสินค้าด้วย ชื่อสินค้า | [JSON](#signin) | [JSON](#signin)
+| GET   | /week1/products/{id} | หาข้อมูลของสินค้าด้วย id | [JSON](#signin) | [JSON](#signin)
+| GET   | /week1/products/catalog/{name} | Log in | [JSON](#signin) | [JSON](#signin)
+| GET   | /week1/products/catalog/{name} | Log in | [JSON](#signin) | [JSON](#signin)
+| GET   | /week1/products/catalog/{name} | Log in | [JSON](#signin) | [JSON](#signin)
+| GET   | /week1/products/catalog/{name} | Log in | [JSON](#signin) | [JSON](#signin)
+| GET   | /week1/products/catalog/{name} | Log in | [JSON](#signin) | [JSON](#signin)
+| GET   | /week1/products/catalog/{name} | Log in | [JSON](#signin) | [JSON](#signin)
+| GET   | /week1/products/catalog/{name} | Log in | [JSON](#signin) | [JSON](#signin)
+| GET   | /week1/products/catalog/{name} | Log in | [JSON](#signin) | [JSON](#signin)
+| GET   | /week1/products/catalog/{name} | Log in | [JSON](#signin) | [JSON](#signin)
+| GET   | /week1/products/catalog/{name} | Log in | [JSON](#signin) | [JSON](#signin)
+| GET   | /week1/products/catalog/{name} | Log in | [JSON](#signin) | [JSON](#signin)
