@@ -27,3 +27,5 @@
 | POST   | /week1/orders/confirm| ทำการสร้างรายการ order (สั่งซื้อสินค้า) | [request_confirm_order](https://github.com/onyx814/assignment-java-boot-camp/blob/week1/req/request_confirm_order.json) | [response_confirm_order](https://github.com/onyx814/assignment-java-boot-camp/blob/week1/resp/response_confirm_order.json)
 | GET   | /week1/orders/{id} | get ข้อมูลรายการคำสั่งซื้อสินค้าจาก order id (summary) | - | [response_find_order_by_id](https://github.com/onyx814/assignment-java-boot-camp/blob/week1/resp/response_order_find_by_id.json)
 
+
+อธิบายลำดับการเรียกใช้ APIs 
