@@ -15,17 +15,14 @@
 หมายเหตุ : port สำหรับใช้ทดสอบ คือ 9090
 | Method | Url | Description | Sample Valid Request Body | Sample Valid Response Body | 
 | ------ | --- | ---------- | --------------------------- | --------------------------- |
-| GET| /week1/products | หาข้อมูลสินค้าทั้งหมด | [JSON](#signup) | [JSON](#signup)
-| GET   | /week1/products/catalog/{name} | หาข้อมูลของสินค้าด้วย ชื่อสินค้า | [JSON](#signin) | [JSON](#signin)
-| GET   | /week1/products/{id} | หาข้อมูลของสินค้าด้วย id | [JSON](#signin) | [JSON](#signin)
-| GET   | /week1/products/catalog/{name} | Log in | [JSON](#signin) | [JSON](#signin)
-| GET   | /week1/products/catalog/{name} | Log in | [JSON](#signin) | [JSON](#signin)
-| GET   | /week1/products/catalog/{name} | Log in | [JSON](#signin) | [JSON](#signin)
-| GET   | /week1/products/catalog/{name} | Log in | [JSON](#signin) | [JSON](#signin)
-| GET   | /week1/products/catalog/{name} | Log in | [JSON](#signin) | [JSON](#signin)
-| GET   | /week1/products/catalog/{name} | Log in | [JSON](#signin) | [JSON](#signin)
-| GET   | /week1/products/catalog/{name} | Log in | [JSON](#signin) | [JSON](#signin)
-| GET   | /week1/products/catalog/{name} | Log in | [JSON](#signin) | [JSON](#signin)
-| GET   | /week1/products/catalog/{name} | Log in | [JSON](#signin) | [JSON](#signin)
-| GET   | /week1/products/catalog/{name} | Log in | [JSON](#signin) | [JSON](#signin)
-| GET   | /week1/products/catalog/{name} | Log in | [JSON](#signin) | [JSON](#signin)
+| GET| /week1/products | หาข้อมูลสินค้าทั้งหมด | - | [response_find_product_all](https://github.com/onyx814/assignment-java-boot-camp/blob/week1/resp/response_product_find_all.json)
+| GET   | /week1/products/catalog/{name} | หาข้อมูลของสินค้าด้วย ชื่อสินค้า | - | [response_find_product_by_name](https://github.com/onyx814/assignment-java-boot-camp/blob/week1/resp/response_product_find_by_name.json)
+| GET   | /week1/products/{id} | หาข้อมูลสินค้าที่เลือกด้วย id | - | [response_find_product_by_id](https://github.com/onyx814/assignment-java-boot-camp/blob/week1/resp/response_product_find_by_id.json)
+| POST | /week1/baskets | Log in | [JSON](#signin) | [response_create_basket](https://github.com/onyx814/assignment-java-boot-camp/blob/week1/resp/response_create_basket.json)
+| GET   | /week1/baskets/{id} | Log in |  | [response_find_basket_by_id](https://github.com/onyx814/assignment-java-boot-camp/blob/week1/resp/response_basket_find_by_id.json)
+| PUT   | /week1/baskets/1?status={status} | Log in | | [response_update_basket_status](https://github.com/onyx814/assignment-java-boot-camp/blob/week1/resp/response_update_basket_status.json)
+| GET   | /week1/addresses/default/user/{id} | Log in | [JSON](#signin) | [response_find_default_address_by_user_id](https://github.com/onyx814/assignment-java-boot-camp/blob/week1/resp/response_find_default_address_by_user_id.json)
+| POST| /week1/shipping-address| Log in | [JSON](#signin) | [response_create_shipping_address](https://github.com/onyx814/assignment-java-boot-camp/blob/week1/resp/response_create_shipping_address.json)
+| GET   | /week1/orders/confirm| Log in | [JSON](#signin) | [response_confirm_order](https://github.com/onyx814/assignment-java-boot-camp/blob/week1/resp/response_confirm_order.json)
+| GET   | /week1/orders/{id} | Log in | [JSON](#signin) | [response_find_order_by_id](https://github.com/onyx814/assignment-java-boot-camp/blob/week1/resp/response_order_find_by_id.json)
+
